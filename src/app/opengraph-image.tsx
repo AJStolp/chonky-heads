@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
+export const dynamic = "force-static";
 
 export const alt = "Chonky Heads — Software Studio in Wisconsin";
 export const size = { width: 1200, height: 630 };
@@ -64,11 +64,12 @@ export default function OGImage() {
             lineHeight: 1.2,
             marginBottom: "24px",
             letterSpacing: "-1px",
+            display: "flex",
+            flexDirection: "column",
           }}
         >
-          Helping people read,
-          <br />
-          learn, and understand land.
+          <span>Helping people read,</span>
+          <span>learn, and understand land.</span>
         </div>
 
         <div

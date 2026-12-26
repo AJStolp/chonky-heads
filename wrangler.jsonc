@@ -1,0 +1,15 @@
+{
+  // chonkyheads.com: the static export in out/, served by Cloudflare Workers.
+  // `bun run build` writes out/, then `wrangler deploy` publishes it.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chonky-heads",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "chonkyheads.com", "custom_domain": true },
+    { "pattern": "www.chonkyheads.com", "custom_domain": true }
+  ]
+}
